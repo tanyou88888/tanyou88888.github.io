@@ -44,8 +44,8 @@ Icon: https://tanyou88888.github.io/sileo/icon.png
 =======
 >>>>>>> 888c6c7 (修复版本写法不一致触发日记块误删/重复插入：enrich 增加版本号归一化比对（去 epoch/+后缀），并清理重复块)
 MD5Sum:
- 1b774b051cca75fe0cc03a79b1441cf6    17959 Packages
- 553718cb2d84d425d08fdd1e34434cb7     5532 Packages.gz
+ fbe04e59fbbdea82ddf0275c132ffa6d    17959 Packages
+ 9e8cd02c05bb482a73eec73c4db9fcfc     5534 Packages.gz
 SHA256:
- f9604cd8837e9789d5700f6e88a3c7882171c27ac9af3303382ffd2c5780d19c    17959 Packages
- 51c5123e210df7bd7a8bf79eb1ebd82e64faa2b916bfd1266ba98df6b16ecfd4     5532 Packages.gz
+ bf467bc8174889ab25456cd8af4f20bbfce80bee67ce830fce44f5e44d054b5b    17959 Packages
+ ec863eb40c0a4969515df332f66e05fd453137aa6e8a2a8b5c148d167724c77d     5534 Packages.gz
