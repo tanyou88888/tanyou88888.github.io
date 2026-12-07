@@ -377,10 +377,10 @@ Architecture: iphoneos-arm64
 Maintainer: Ole André Vadla Ravnås <oleavr@nowsecure.com>
 Installed-Size: 78564
 Filename: debs/rootless/frida_17.31.1_iphoneos-arm64.deb
-Size: 23570692
-MD5sum: 5765eb0503ceb52632ff899de1113946
-SHA1: 4dbc79f77eff9d173d2a2d3f35ee2d94a7a8355e
-SHA256: cfd130168666f32addf77ba583a1a9caa33a37383908e043d1c2fa7de80d3b3d
+Size: 23571916
+MD5sum: 5075a759fefb2aa6ba8abfe089c151ce
+SHA1: fe7fc6395b648ebb75c201c8e41c6b2c1d3f85fc
+SHA256: 0b0ac8b453050bacfb73072160ba4a14a7fce3096031941bbdc7ba61a9906918
 Section: rootless 插件
 Description: Observe and reprogram running programs.
 Author: Frida Developers <oleavr@nowsecure.com>
