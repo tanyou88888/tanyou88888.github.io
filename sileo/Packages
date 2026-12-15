@@ -331,27 +331,7 @@ Author: 来了老弟
 Package: re.frida.server
 Name: Frida
 Icon: https://tanyou88888.github.io/sileo/icons/re.frida.server.png
-SileoDepiction: https://tanyou88888.github.io/sileo/depictions/re.frida.server.json?v=f85af3a6
-Version: 17.30.2
-Architecture: iphoneos-arm64
-Maintainer: Ole André Vadla Ravnås <oleavr@nowsecure.com>
-Installed-Size: 78532
-Filename: debs/rootless/frida_17.30.2_iphoneos-arm64.deb
-Size: 23564300
-MD5sum: f06550be3fc73a4bf0fd44594a4d96b2
-SHA1: 3bbcd4b3237aff1306960e84679e887c91574c0e
-SHA256: 17134bf6195b1430a4c932f7c4c670011c6c7c5246101a83ad4a928bf48534fd
-Section: rootless 插件
-Description: Observe and reprogram running programs.
-Author: Frida Developers <oleavr@nowsecure.com>
-Homepage: https://frida.re/
-Conflicts: re.frida.server64
-Priority: optional
-
-Package: re.frida.server
-Name: Frida
-Icon: https://tanyou88888.github.io/sileo/icons/re.frida.server.png
-SileoDepiction: https://tanyou88888.github.io/sileo/depictions/re.frida.server.json?v=f85af3a6
+SileoDepiction: https://tanyou88888.github.io/sileo/depictions/re.frida.server.json?v=7a0dcc78
 Version: 17.31.0
 Architecture: iphoneos-arm64
 Maintainer: Ole André Vadla Ravnås <oleavr@nowsecure.com>
@@ -371,7 +351,7 @@ Priority: optional
 Package: re.frida.server
 Name: Frida
 Icon: https://tanyou88888.github.io/sileo/icons/re.frida.server.png
-SileoDepiction: https://tanyou88888.github.io/sileo/depictions/re.frida.server.json?v=f85af3a6
+SileoDepiction: https://tanyou88888.github.io/sileo/depictions/re.frida.server.json?v=7a0dcc78
 Version: 17.31.1
 Architecture: iphoneos-arm64
 Maintainer: Ole André Vadla Ravnås <oleavr@nowsecure.com>
@@ -381,6 +361,26 @@ Size: 23569572
 MD5sum: 88f05752d2d787372e2025e551c7da1a
 SHA1: 9f78bbdef5004c14e38f584c8f9bafc08482c069
 SHA256: bcab65e29229eaea046d8dade716e661b196174c5e00497522ca57d40624cceb
+Section: rootless 插件
+Description: Observe and reprogram running programs.
+Author: Frida Developers <oleavr@nowsecure.com>
+Homepage: https://frida.re/
+Conflicts: re.frida.server64
+Priority: optional
+
+Package: re.frida.server
+Name: Frida
+Icon: https://tanyou88888.github.io/sileo/icons/re.frida.server.png
+SileoDepiction: https://tanyou88888.github.io/sileo/depictions/re.frida.server.json?v=7a0dcc78
+Version: 17.32.0
+Architecture: iphoneos-arm64
+Maintainer: Ole André Vadla Ravnås <oleavr@nowsecure.com>
+Installed-Size: 79516
+Filename: debs/rootless/frida_17.32.0_iphoneos-arm64.deb
+Size: 23976700
+MD5sum: 02946c21c05f1e02f9b1f847268bc643
+SHA1: 3eedbd05226c12dcb7719ff340b1af0e7f3c5ba8
+SHA256: 0c3ad96ccdc55684eb3989181fc17ca7bd635b206a8feb301c979d538554c682
 Section: rootless 插件
 Description: Observe and reprogram running programs.
 Author: Frida Developers <oleavr@nowsecure.com>
